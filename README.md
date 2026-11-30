@@ -45,12 +45,20 @@ Out of scope: performance, security, database/backend, API testing and live paym
 
 ## Repository Contents
 
+- `src/test/java/` – Selenium WebDriver + TestNG automation scripts, one package per feature (HomePage, SeleniumPage, InsurancePage, AgilePage, BankProject, SecurityProject, TelecomPage, PaymentGatewayProject, NewTours, SEO)
+- `testng.xml` – TestNG suite configuration
+- `pom.xml` – Maven project configuration and dependencies
 - `Test_Plan_Document.docx` – objectives, scope, environment, schedule, risks
 - `Test_Summary_Report.docx` – metrics, defect summary, conclusion
 - `Test_Signoff_Document.docx` – completion approval
 - `Main_Project.xlsx` – test cases, RTM, defect report, test report
 
-`Main_Project.xlsx` has these sheets: Cover Page, Features, Testcase Preparation, RTM, Defect Report, Test Report.
+## How to Run the Automation Tests
+
+1. Install Java (JDK), Eclipse IDE and Google Chrome.
+2. Clone or download this repository and import it into Eclipse as a Maven project.
+3. Let Maven download the dependencies from `pom.xml`.
+4. Right-click `testng.xml` and choose **Run As → TestNG Suite**.
 
 ## What This Project Demonstrates
 
