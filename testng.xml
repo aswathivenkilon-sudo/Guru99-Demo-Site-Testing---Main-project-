@@ -1,0 +1,50 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Guru99 Complete Test Suite">
+
+    <test name="All Guru99 Projects">
+
+        <classes>
+
+            <!-- Homepage -->
+            <class name="HomePage.HomePageTestcases"/>
+
+            <!-- Selenium Page -->
+            <class name="SeleniumPage.SeleniumTestCases"/>
+
+            <!-- Insurance Page -->
+            <class name="InsurancePage.RegistrationLogin"/>
+
+            <!-- Agile Page -->
+            <class name="AgilePage.AgileTestcases"/>
+
+            <!-- Bank Project -->
+            <class name="BankProject.EditDeleteCustomer"/>
+            <class name="BankProject.LoginPage"/>
+            <class name="BankProject.ManagerPageGtplBank"/>
+            <class name="BankProject.NewAccount"/>
+            <class name="BankProject.NewCustomer"/>
+
+            <!-- Security Project -->
+            <class name="SecurityProject.CustomerPage"/>
+
+            <!-- Telecom Project -->
+            <class name="TelecomProject.AddCustomer"/>
+            <class name="TelecomProject.AddTarifPlans"/>
+            <class name="TelecomProject.AddTarifPlansCustomer"/>
+
+            <!-- Payment Gateway Project -->
+            <class name="PaymentGatewayProject.PaymentGateway"/>
+
+            <!-- New Tours -->
+            <class name="NewTours.HomePage"/>
+            <class name="NewTours.SignOnPage"/>
+
+            <!-- SEO -->
+            <class name="SEO.SeoPage1"/>
+
+        </classes>
+
+    </test>
+
+</suite>
